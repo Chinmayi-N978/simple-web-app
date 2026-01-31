@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <h1>My Portfolio</h1>
+
+  <p><strong>Email:</strong> <span id="userEmail"></span></p>
+
+  <h2>About Me</h2>
+  <p>I am a passionate web developer learning full-stack development.</p>
+
+  <h2>Skills</h2>
+  <ul>
+    <li>HTML, CSS, JavaScript</li>
+    <li>Basic Node.js</li>
+    <li>MongoDB (learning)</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <ul>
+    <li>Simple Web Application (Login & Portfolio)</li>
+  </ul>
+
+  <button onclick="logout()">Logout</button>
+
+  <script>
+    document.getElementById("userEmail").innerText =
+      localStorage.getItem("email");
+
+    function logout() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
